@@ -1,5 +1,6 @@
 # 💫 About Me:
 Hi, I'm Nimish — a passionate Java Backend Developer with hands-on experience building RESTful APIs and web applications using Spring Boot. I'm currently sharpening my skills in Core Java, exploring microservices, and building real-world projects like a Task Scheduler, TODO app, and Expense Tracker.<br><br>I love writing clean, efficient code and constantly learning new things in the backend and cloud ecosystem.<br>📌 Tech Stack: Java | Spring Boot | MySQL | REST APIs | GitHub
+Python | NumPy | Pandas | Scikit-learn | TensorFlow | Keras | Matplotlib
 
 
 # 💻 Tech Stack:
